@@ -1,5 +1,7 @@
 # Mouse-Potato
-Micromouse design for AAMC 2024
+Micromouse design for AAMC 2024. Our team won first place!
+
+![picture of the assembled mouse](assembled_image.jpeg)
 
 ## Major Components
 
